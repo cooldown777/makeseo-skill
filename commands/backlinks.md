@@ -17,8 +17,7 @@ your project; more given → more received from real, high-DR businesses.
    automatically, so you usually don't place them by hand — but you can point the user at good
    targets and confirm the project participates.
 
-3. **Explain the economics** if asked: free/trial accounts don't participate (and their
-   published articles carry a makeseo signature); paid accounts exchange links and drop the
-   signature automatically.
+3. **Explain the economics** if asked: accounts without a paid subscription don't
+   participate; paid accounts exchange links.
 
 Do not link to a competitor's domain, ever.
