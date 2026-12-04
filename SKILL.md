@@ -2,7 +2,7 @@
 name: makeseo
 description: SEO automation for AI agents — real keyword volume, makeseo-generated articles, CMS publishing, a backlink exchange, topic-cluster planning, a technical site audit, Search Console analysis, and AI-visibility (GEO) tracking, all driven through the makeseo REST API with curl + jq. makeseo writes the article; you drive the process and publish.
 homepage: https://makeseo.co
-version: 0.2.2
+version: 0.2.5
 allowed-tools: Bash(curl, jq, node, cat), WebFetch, WebSearch, Read, Write
 ---
 
@@ -143,7 +143,7 @@ article and makeseo credits your project; more given → more received from real
 - Before generating, if the project participates, call `GET /backlink-targets?project_id=X`.
 - makeseo folds network links into generated articles automatically when eligible; the exchange
   ledger is `GET /backlinks` (org-scoped — credits belong to the account, not one project).
-- Free / trial accounts do not participate and their published articles carry a makeseo signature.
+- Accounts without a paid subscription do not participate.
 
 ## Keyword volume — measured, never guessed
 
@@ -163,6 +163,10 @@ You don't write it, but know what you get so you can judge and optimize it:
   from the customer's brand. Language follows the project (German uses Du-form).
 - Meta description is pulled to the SEO rule-base limit; a pre-publish **quality gate** holds any
   article that violates a hard rule as a draft for human review (people-first, never auto-forced).
+- Images: a drawn featured image in 1.91:1 (WebP in the article, PNG as `og:image`) and up to three
+  infographics built only from the article's own blocks, each in a desktop and a phone version.
+  Customer brand color or neutral, never makeseo violet; varied per post. See
+  `references/visuals.md`.
 
 ## Error handling
 
@@ -209,8 +213,10 @@ match on it, not the (German) hint.
 - `references/gsc-playbook.md` — Search Console data traps + the finding→plan back-channel
 - `references/cluster-planning.md` — pillar + supporting clusters from `is_pillar`/`cluster_id`
 - `references/onboarding-guide.md` — what makeseo captures and why
-- `references/plans-and-backlinks.md` — plan, article/website upsells, backlink exchange
+- `references/plans-and-backlinks.md` — plan, article/website upsells, backlink exchange, **results guarantee** (never noindex/delete articles or disconnect CMS/GSC without warning — it can void the customer's refund guarantee)
 - `references/platform-guide.md` — where things live in makeseo
+- `references/visuals.md` — featured images and infographics: formats, types, variety, the
+  image quality gate, and what an agent may (not) ask for
 
 ## Rules & scripts
 

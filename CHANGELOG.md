@@ -28,6 +28,35 @@ from drifting the way a 122 KB monolith does:
 
 ---
 
+## [0.2.5] — 2026-12-04
+
+### Fixed
+- **Pricing and trial were out of date** with the product. makeseo dropped the trial on
+  2026-09-02 (Grow is bought directly; a new account is locked until checkout) and the makeseo
+  signature under trial posts went with it. Grow now bills 39 €/mo, 84 €/quarter or 228 €/yr
+  (mirrored from makeseo `src/lib/billing/plans.ts → PLAN_CYCLES`), not 89 €/mo. Updated
+  `references/plans-and-backlinks.md`, `SKILL.md`, `README.md`, `commands/backlinks.md` and the
+  `90-day-seo-sprint` sub-skill. No API change: all 15 `/api/v1` endpoints still match.
+
+## [0.2.4] — 2026-09-28
+
+### Added
+- **Visuals** documented (`references/visuals.md`): renderer 5 is makeseo's minimum quality
+  standard for drawn featured images and infographics. It covers formats (1.91:1 header,
+  wide/narrow infographics), the seven infographic types and their rules, per-post variety,
+  brand handling (customer color or neutral, never makeseo violet), and the image quality gate.
+  Numbers are mirrored into `rules/seo-thresholds.json → visuals` from makeseo
+  `blueprints/blog-visuals.md`. No new command: images are produced inside `POST /articles`.
+
+## [0.2.3] — 2026-09-28
+
+### Added
+- **Results guarantee** documented (`references/plans-and-backlinks.md`): what it promises, how
+  makeseo measures it, the conditions checked daily, and the agent rules that follow (never
+  noindex/delete articles or disconnect CMS/GSC silently). Numbers mirrored into
+  `rules/seo-thresholds.json → results_guarantee` from makeseo `src/lib/guarantee/config.ts`.
+  No new command: the guarantee has no API endpoint (dashboard only).
+
 ## [0.2.2] — 2026-08-11
 
 ### Fixed

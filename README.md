@@ -9,15 +9,7 @@ Unlike a write-it-yourself content tool, **makeseo writes the article for you** 
 topic, trigger generation, judge and optimize the result, and publish. This skill is the
 agent-facing wrapper around the makeseo REST API.
 
-**→ [makeseo.co/skill](https://makeseo.co/skill)** — what it does in 60 seconds.
-
-> **No makeseo account?** Start with the free
-> [Claude SEO skill](https://makeseo.co/free/claude-seo-skill) — one keyword in, one complete
-> SEO article out, built on the same rulebook. More free tools:
-> [SEO audit](https://makeseo.co/free/seo-audit) ·
-> [competitor report](https://makeseo.co/free/competitor-report) ·
-> [30-day content calendar](https://makeseo.co/free/content-calendar) ·
-> [SEO checklist](https://makeseo.co/free/seo-checklist).
+**→ [makeseo.co/skill](https://makeseo.co/skill)** — what it does in 60 seconds, and how to get started.
 
 ## Install
 
@@ -120,9 +112,8 @@ Exit `0` = clean, `1` = violations (one line each), `2` = usage/IO error. `/writ
 makeseo connects real businesses in a peer network. When a generated article references another
 member, makeseo credits your project; more given → more received from real, high-DR sources.
 `GET /backlinks` is the org ledger; `GET /backlink-targets` lists member domains. makeseo folds
-eligible links into generated articles automatically — you don't place them by hand. Free/trial
-accounts don't participate, and their published articles carry a makeseo signature (appended at
-delivery, so it disappears on upgrade). Never link a competitor.
+eligible links into generated articles automatically — you don't place them by hand. Accounts
+without a paid subscription don't participate. Never link a competitor.
 
 ## API cheatsheet (curl)
 
