@@ -22,7 +22,7 @@ the "what do I do, and in what order" question that the flat command list doesn'
   **makeseo generates the full article** — the agent picks topics, judges output, and publishes.
 
 ## The honest gating (stated up front, not at week 6)
-The 3-day trial needs a card; generation and publishing need a **live subscription** and each
+There is no trial (Grow is bought directly); generation and publishing need a **live subscription** and each
 generated article spends one from the **monthly article quota**. A sprint that generates a lot
 needs the right **article tier** chosen on day 0 — the sprint does that math before it schedules.
 

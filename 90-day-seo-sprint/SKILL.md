@@ -23,7 +23,8 @@ judgement, not a second API.
 Reads (audit, GSC, keywords, calendar) work on any account. Two things cost money and can stop
 the sprint dead, so plan for them on **day 0**, not week 6:
 
-- **The 3-day trial needs a card.** No card, no generation. Surface this immediately.
+- **There is no trial — Grow is bought directly.** Without a completed checkout the account is
+  locked (quota 0). Surface this immediately.
 - **Generation and publishing need a live subscription** (`trialing`/`active`/`past_due` in
   grace). `POST /articles` and `POST /articles/:id/publish` throw `402 subscription_inactive`
   otherwise.
@@ -159,8 +160,8 @@ answers.** New content alone plateaus; this phase is what makes month 4 grow fas
 Run **`/backlinks`**. `GET /backlink-targets?project_id=$PID` lists other orgs that opted into
 the exchange; makeseo folds 1–2 network references into eligible generated articles automatically,
 and `GET /backlinks` is the org-scoped ledger (it never throws). More given → more received from
-real, participating businesses. **Trial/free accounts don't participate** and their published
-posts carry a makeseo signature — another reason the live subscription matters. Report earned vs
+real, participating businesses. **Accounts without a paid subscription don't participate** —
+another reason the live subscription matters. Report earned vs
 scheduled links honestly; never invent a DR or count a `null` as a number.
 
 ### Optimize the striking-distance list (`/optimize`)
